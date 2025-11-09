@@ -1,0 +1,2 @@
+# SamSvojMajstorAI
+Ustedite vas novac !
